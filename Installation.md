@@ -45,7 +45,10 @@ and instal package into the IDE by "Menu:/Sketch/Include Libriary -> Add Zip Lib
 The release compiles with error when used together with Servo of the Arduino library. Fixed in my fork. Pull request not yet merged. Download Zip of Repository and then install it.  
 ![](https://github.com/GSTCH/SketchMadeEASY/blob/Dev/Resource/Images/GettingStarted/GitHub_Download%2CServoTimer2.png)  
 
+and instal package into the IDE by "Menu:/Sketch/Include Libriary -> Add Zip Library..."  
+
 ### DifferentialSteering  
 https://github.com/edumardo/DifferentialSteering  
 ![](https://github.com/GSTCH/SketchMadeEASY/blob/Dev/Resource/Images/GettingStarted/GitHub_Download%2CDifferentialSteering.png)  
 
+and instal package into the IDE by "Menu:/Sketch/Include Libriary -> Add Zip Library..."  
