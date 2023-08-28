@@ -1,4 +1,3 @@
-# Installation
 This document describe how to install **Sketch made EASY** and all required libraries.
 
 ## Install Sketch made EASY
