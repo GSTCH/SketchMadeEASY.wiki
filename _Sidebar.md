@@ -2,4 +2,4 @@
 * [Home](https://github.com/GSTCH/SketchMadeEASY/wiki)
 
 **Getting started**
-* [Install Library](https://github.com/GSTCH/SketchMadeEASY/wiki/Installation)
+* [Install library](https://github.com/GSTCH/SketchMadeEASY/wiki/Installation)
