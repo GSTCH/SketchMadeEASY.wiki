@@ -5,7 +5,7 @@ Touch "EASY-Logo" to change the virtual screens.<BR>
 <BR>
 
 ## Install iOS
-Currently only works with Al Companion (look chapter "with google account").
+Currently only works with Al Companion (look chapter "with google account").<BR>
 <BR>
 
 ## Install Android (without Google Account)
