@@ -1,4 +1,4 @@
-This document describe a simple example, turning a LED on and off by switch. To not use any resistors, the input is set to XYZ. This is the default value as well  
+This document describe a simple example, turning a LED on and off by switch. To not use any resistors, the input is set to PullDownInternal. This is the default value as well  
 
 ## Schematic
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/01-SwitchAndLamp/01-SwitchAndLamp.jpg" width="50%" height="50%">  
