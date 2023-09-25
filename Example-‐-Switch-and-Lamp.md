@@ -1,4 +1,3 @@
-# Example 01 - Sketch and Lamp
 This document describe a simple example, turning a LED on and off by switch. To not use any resistors, the input is set to XYZ. This is the default value as well  
 
 ## Schematic
