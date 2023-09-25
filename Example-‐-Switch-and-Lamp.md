@@ -7,8 +7,10 @@ This document describe a simple example, turning a LED on and off by switch. To 
 ## Code
 #include <Easy.h>
 
-//*****************************************************************<BR>
-//* Configure your sketch here...<BR>
+***
+Configure your sketch here...<BR>
+***
+
 #define SWITCH_PIN 39<BR>
 #define LED_PIN 6<BR>
 <BR>
@@ -38,11 +40,14 @@ void setup() {
   ControlManagerFactory::GetControlManager()->Setup();<BR>
 }<BR>
 <BR>
-//*****************************************************************<BR>
-//* Run: No additional code is required<BR>
+
+***
+Run: No additional code is required<BR>
+***
 void loop() {<BR>
   ControlManagerFactory::GetControlManager()->Loop();<BR>
 <BR>
   // Depending on Arduino it needs a short delay. Do not add any other delays!<BR>
   delay(5);<BR>
 }<BR>
+
