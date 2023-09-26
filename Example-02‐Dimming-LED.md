@@ -13,7 +13,7 @@ This document describe a simple example, dimming a LED by potentiometer. If **Sk
 
 void setup()
 {
-    //((*** Initialize: Configure your sketch here....
+  //((*** Initialize: Configure your sketch here....
  
   //** Create actuator:
   // A variable output has a range from 0 to 255. It's needs PWM pin.
