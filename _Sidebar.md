@@ -11,4 +11,5 @@
 * [01-Empty template](https://github.com/GSTCH/SketchMadeEASY/wiki/Template-01-%E2%80%90-EmptyTemplate)  
 
 *Examples*  
-* [01-Switch and lamp](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-01-%E2%80%90-Switch-and-Lamp)  
+* [01-Switch and Lamp](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-01-%E2%80%90-Switch-and-Lamp)  
+* [02-Dimming LED](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-02%E2%80%90Dimming-LED)  
