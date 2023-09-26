@@ -1,4 +1,4 @@
-This document describe a dimming a LED by potentiometer with an on/off switch. If Sketch Made EASY is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Example/03-DimmingLedWithSwitch".
+This document describe a dimming a LED by potentiometer with an on/off switch. If **Sketch Made EASY** is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Example/03-DimmingLedWithSwitch".
 
 ## Schematic
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/03-DimmingLedWithSwitch/03-DimmingLedWithSwitch.jpg" width="50%" height="50%">  
