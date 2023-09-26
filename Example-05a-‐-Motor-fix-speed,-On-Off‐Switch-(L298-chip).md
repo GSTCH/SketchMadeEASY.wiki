@@ -9,7 +9,7 @@ Motor fix speed, controlled by switch (L-0-R). Motor turn 100% of the maximum sp
 
 //*****************************************************************
 // Parameter Motor L298
-#define MOTOR_SPEEDPIN 11
+#define MOTOR_SPEEDPIN 10
 #define MOTOR_DIRECTIONPIN 12
 // Parameter of Switch
 #define MOTOR_SWITCH_FORWARDPIN 36
