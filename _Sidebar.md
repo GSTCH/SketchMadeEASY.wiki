@@ -13,4 +13,4 @@
 *Examples*  
 * [01-Switch and Lamp](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-01-%E2%80%90-Switch-and-Lamp)  
 * [02-Dimming LED](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-02%E2%80%90Dimming-LED)  
-* [03-Dimming LED with Swich](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-03-%E2%80%90-Dimming-LED-with-Switch)
+* [03-Dimming LED with Switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-03-%E2%80%90-Dimming-LED-with-Switch)
