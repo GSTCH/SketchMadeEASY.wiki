@@ -1,7 +1,7 @@
 Motor fix speed, controlled by switch (L-0-R). Motor turn 100% of the maximum speed forward and into the other direction (backwards) 80%. The motor is controlled by the I2C-Bus MotorShield V2 from Adafruit. If **Sketch Made EASY** is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Examples/05-MotorFixSpeedSwitch".
 
 ## Schematic
-<img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/05-MotorFixSpeedSwitch/05-MotorFixSpeedSwitch-AdafruitV2.jpg" width="60%" height="60%">  
+<img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/05-MotorFixSpeedSwitch/05-MotorFixSpeedSwitch-AdafruitV2.jpg" width="70%" height="70%">  
 
 ## Code
 ```C++
