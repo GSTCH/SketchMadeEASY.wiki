@@ -10,7 +10,6 @@ This document describe a simple example, dimming a LED by potentiometer. If **Sk
 //*****************************************************************
 #define POTI_PIN A0
 #define LED_PIN 6
-#define ONBOARD_LED_PIN 13
 
 void setup()
 {
