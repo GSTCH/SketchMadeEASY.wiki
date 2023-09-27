@@ -1,4 +1,4 @@
-Motor with variable speed, controlled by switch (L-0-R). The motor is controlled by a L298 chip. If **Sketch made EASY** is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Examples/06-MotorVariableSpeedSwitch".
+Motor with variable speed, controlled by switch (L-0-R). The motor is controlled by a L298 chip. If **Sketch Made EASY** is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Examples/06-MotorVariableSpeedSwitch".
 
 ## Schematic
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/06-MotorVariableSpeedSwitch/06-MotorVariableSpeedSwitch-L298.jpg" width="60%" height="60%">  
