@@ -4,6 +4,7 @@ Motor fix speed, controlled by switch (L-0-R). Motor turn 100% of the maximum sp
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/05-MotorFixSpeedSwitch/05-MotorFixSpeedSwitch-AdafruitV2.jpg" width="70%" height="70%">  
 
 ## Code
+The thee variants differ in the definition of the actuator (motor).
 ```C++
 #include <Easy.h>
 
