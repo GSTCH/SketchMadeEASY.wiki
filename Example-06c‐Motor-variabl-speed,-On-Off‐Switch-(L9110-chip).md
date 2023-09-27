@@ -8,6 +8,7 @@ The three variants differ in the definition of the actuator (motor).
 ```C++
 #include <Easy.h>
 
+//*****************************************************************
 // Parameter Motor L9110
 #define MOTOR_PINA1 44
 #define MOTOR_PINB1 46
