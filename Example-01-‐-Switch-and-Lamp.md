@@ -7,6 +7,7 @@ This document describe a simple example, turning a LED on and off by switch. To 
 ```C++
 #include <Easy.h>
 
+//*****************************************************************
 #define SWITCH_PIN 39  
 #define LED_PIN 6   
 
@@ -36,7 +37,7 @@ void setup() {
   ControlManagerFactory::GetControlManager()->Setup();  
 }  
   
-
+//*****************************************************************
 void loop() {  
   // Run: No additional code is required  
   ControlManagerFactory::GetControlManager()->Loop();  
