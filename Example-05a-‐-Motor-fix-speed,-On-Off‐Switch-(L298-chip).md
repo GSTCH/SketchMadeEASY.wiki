@@ -1,4 +1,4 @@
-Motor fix speed, controlled by switch (L-0-R). Motor turn 100% of the maximum speed forward and into the other direction (backwards) 80%. The motor is controlled by a L298 chip. If Sketch Made EASY is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Examples/05-MotorFixSpeedSwitch".
+Motor fix speed, controlled by switch (L-0-R). Motor turn 100% of the maximum speed forward and into the other direction (backwards) 80%. The motor is controlled by a L298 chip. If **Sketch made EASY** is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Examples/05-MotorFixSpeedSwitch".
 
 ## Schematic
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/05-MotorFixSpeedSwitch/05-MotorFixSpeedSwitch-L298.jpg" width="60%" height="60%">  
