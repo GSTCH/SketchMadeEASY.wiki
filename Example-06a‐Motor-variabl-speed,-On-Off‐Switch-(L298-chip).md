@@ -24,7 +24,7 @@ void setup()
   //((*** Initialize: Configure your sketch here....
   
   //** Create actuator:
-  //MotorL298* motor = new MotorL298(MOTOR_DIRECTIONPIN, MOTOR_SPEEDPIN);
+  MotorL298* motor = new MotorL298(MOTOR_DIRECTIONPIN, MOTOR_SPEEDPIN);
 
   //** Create input:
   // Switch used by condition in the logic.
