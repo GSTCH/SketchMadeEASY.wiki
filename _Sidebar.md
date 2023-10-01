@@ -20,3 +20,5 @@
 * [07‐Motor variable speed, direction‐ and main‐switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-07%E2%80%90Motor-variable-speed,-direction%E2%80%90-and-main%E2%80%90switch)
 * [08‐Motor toggles between limit switches](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-08%E2%80%90Motor-toggles-between-Limit%E2%80%90Switches)
 * [09‐Motor toggles between limit switches, main switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-09%E2%80%90Motor-toggles-between-limit-switches,-main-switch)
+* [10‐Main Motor turns between limit switches, second follows](
+https://github.com/GSTCH/SketchMadeEASY/wiki/Example-10%E2%80%90Main-Motor-turns-between-limit-switches,-second-follows)
