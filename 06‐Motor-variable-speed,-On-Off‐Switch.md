@@ -11,12 +11,10 @@ If **Sketch Made EASY** is installed, it can be opened via menu: "File:/Example/
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/06-MotorVariableSpeedSwitch/06-MotorVariableSpeedSwitch-L298.jpg" width="60%" height="60%">  
 
 ## Code
-The three variants differ in the definition of the actuator (motor).
 ```C++
 #include <Easy.h>
 
 //*****************************************************************
-// Parameter Motor
 // Parameter Motor L298
 #define MOTOR_SPEEDPIN 10
 #define MOTOR_DIRECTIONPIN 12
@@ -76,12 +74,10 @@ void loop() {
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/06-MotorVariableSpeedSwitch/06-MotorVariableSpeedSwitch-AdafruitV2.jpg" width="60%" height="60%">  
 
 ## Code
-The three variants differ in the definition of the actuator (motor).
 ```C++
 #include <Easy.h>
 
 //*****************************************************************
-// Parameter Motor
 // Parameter  I2C Motor
 #define MOTOR_NUMBER 1
 // Parameter of Switch
@@ -140,7 +136,6 @@ void loop() {
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/06-MotorVariableSpeedSwitch/06-MotorVariableSpeedSwitch-L9110.jpg" width="60%" height="60%">  
 
 ## Code
-The three variants differ in the definition of the actuator (motor).
 ```C++
 #include <Easy.h>
 
