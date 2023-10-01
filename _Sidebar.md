@@ -22,3 +22,4 @@
 * [09‐Motor toggles between limit switches, main switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-09%E2%80%90Motor-toggles-between-limit-switches,-main-switch)
 * [10‐Main Motor turns between limit switches, second follows](
 https://github.com/GSTCH/SketchMadeEASY/wiki/Example-10%E2%80%90Main-Motor-turns-between-limit-switches,-second-follows)
+* [11-Two motors, one turns after the other](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-11%E2%80%90Two-motors,-one-turns-after-the-other)
