@@ -7,7 +7,7 @@ Two motors, one movement after the other. First toggles between limit switches. 
 
 # Adafruit MotorShield V2 at I2C‐Bus<a id='2'/>
 ## Schematic
-<img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/11-TowMotorsOneTurnsAfterTheOther/11-TowMotorsOneTurnsAfterTheOther-AdafruitV2.jpg" width="70%" height="70%">  
+<img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/11-TwoMotorsOneTurnsAfterTheOther/11-TwoMotorsOneTurnsAfterTheOther-AdafruitV2.jpg" width="70%" height="70%">  
 
 ## Code
 ```C++
