@@ -5,6 +5,8 @@ Two motors, one movement after the other. First toggles between limit switches. 
 * [Adafruit MotorShield V2](#2)
 * L9110
 
+This example with a schematic of the Adafruit MotorShield V2. Change the actuator to use another. If Sketch Made EASY is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Examples/11-TwoMotorsOneTurnsAfterTheOther".
+
 # Adafruit MotorShield V2 at I2C‐Bus<a id='2'/>
 ## Schematic
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/11-TwoMotorsOneTurnsAfterTheOther/11-TwoMotorsOneTurnsAfterTheOther-AdafruitV2.jpg" width="70%" height="70%">  
