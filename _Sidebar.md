@@ -16,9 +16,5 @@
 * [03-Dimming LED with Switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-03-%E2%80%90-Dimming-LED-with-Switch)
 * [04-Blinking LED](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-04-%E2%80%90-Blinking-LED)
 * [05‐Motor fix speed, On/Off‐Switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-05-%E2%80%90-Motor-fix-speed,-On-Off%E2%80%90Switch)
-
-* [06a‐Motor variable speed, On/Off‐Switch (L298 chip)](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-06b%E2%80%90Motor-variable-speed,-On-Off%E2%80%90Switch-(Adafruit-MotorShield-V2-at-I2C%E2%80%90Bus))  
-* [06b‐Motor variable speed, On/Off‐Switch (Adafruit MotorShield V2 at I2C-Bus)](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-06a%E2%80%90Motor-variable-speed,-On-Off%E2%80%90Switch-(L298-chip))  
-* [06c‐Motor variable speed, On/Off‐Switch (L9110 chip)](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-06c%E2%80%90Motor-variable-speed,-On-Off%E2%80%90Switch-(L9110-chip))  
-
+* [06‐Motor variable speed, On/Off‐Switch](https://github.com/GSTCH/SketchMadeEASY/wiki/06%E2%80%90Motor-variable-speed,-On-Off%E2%80%90Switch)
 
