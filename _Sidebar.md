@@ -16,5 +16,5 @@
 * [03-Dimming LED with Switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-03-%E2%80%90-Dimming-LED-with-Switch)
 * [04-Blinking LED](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-04-%E2%80%90-Blinking-LED)
 * [05‐Motor fix speed, On/Off‐Switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-05-%E2%80%90-Motor-fix-speed,-On-Off%E2%80%90Switch)
-* [06‐Motor variable speed, On/Off‐Switch](https://github.com/GSTCH/SketchMadeEASY/wiki/06%E2%80%90Motor-variable-speed,-On-Off%E2%80%90Switch)
-* [07‐Motor variable speed, direction‐ and main‐switch](https://github.com/GSTCH/SketchMadeEASY/wiki/07%E2%80%90Motor-variable-speed,-direction%E2%80%90-and-main%E2%80%90switch)
+* [06‐Motor variable speed, On/Off‐Switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-06%E2%80%90Motor-variable-speed,-On-Off%E2%80%90Switch)
+* [07‐Motor variable speed, direction‐ and main‐switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-07%E2%80%90Motor-variable-speed,-direction%E2%80%90-and-main%E2%80%90switch)
