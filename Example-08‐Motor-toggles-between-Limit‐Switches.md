@@ -68,6 +68,7 @@ void loop() {
 ```
 
 # Adafruit MotorShield V2 at I2C‐Bus<a id='2'/>
+## Schematic
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/08-MotorTogglesBetweenLimitSwitches/08-MotorTogglesBetweenLimitSwitches-AdafruitV2.jpg" width="60%" height="60%">  
 
 ## Code
