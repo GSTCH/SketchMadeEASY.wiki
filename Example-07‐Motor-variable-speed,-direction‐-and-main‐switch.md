@@ -1,11 +1,11 @@
 Motor variable speed, controlled by switch (L-0-R) and a additional main switch (0-1). **Sketch Made EASY** supports controlling motors by different chips (shields):
-* L298
-* Adafruit MotorShield V2
-* L9110
+* [L298](#1)
+* [Adafruit MotorShield V2](#2)
+* [L9110](#3)
 
 The different variants are presented in the following chapters. The difference is in the definition of the actuator. If **Sketch Made EASY** is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Examples/07-MotorVariableSpeedDirectionAndMainSwitch".
 
-# L298
+# L298<a id='1'/>
 ## Schematic
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/07-MotorVariableSpeedDirectionAndMainSwitch/07-MotorVariableSpeedDirectionAndMainSwitch-L298.jpg" width="60%" height="60%">  
 
@@ -70,7 +70,7 @@ void loop() {
   delay(5);
 }
 ```
-# Adafruit MotorShield V2 at I2C‐Bus
+# Adafruit MotorShield V2 at I2C‐Bus<a id='2'/>
 ## Schematic
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/07-MotorVariableSpeedDirectionAndMainSwitch/07-MotorVariableSpeedDirectionAndMainSwitch-AdafruitV2.jpg" width="60%" height="60%">  
 
@@ -135,7 +135,7 @@ void loop() {
 }
 ```
 
-# L9110 chip
+# L9110 chip<a id='3'/>
 ## Schematic
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/07-MotorVariableSpeedDirectionAndMainSwitch/07-MotorVariableSpeedDirectionAndMainSwitch-L9110.jpg" width="60%" height="60%">  
 
