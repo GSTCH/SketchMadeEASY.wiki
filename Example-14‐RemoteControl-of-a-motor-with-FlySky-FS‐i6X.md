@@ -1,4 +1,4 @@
-The **Sketch Made EASY** classes support the FlySky FS-i6X (10-channel) RemoteControl. Hardly any more code is required to incorporate these into a sketch.
+The **Sketch Made EASY** classes support the FlySky FS-i6X (10-channel) RemoteControl. Few more code is required to include these into a sketch.  
 If **Sketch Made EASY** is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Examples/14-MotorControlledByFlySky".
 
 # Schematic
