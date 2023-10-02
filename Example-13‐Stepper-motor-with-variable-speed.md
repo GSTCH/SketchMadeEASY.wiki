@@ -6,10 +6,10 @@ Stepper motor speed in relation to a potentiometer. If **Sketch Made EASY** is i
 
 # H-Bridges shields <a id='1'/>
 ## Schematic L9110
-<img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/13-StepperMotorWithVariableSpeed/13-StepperMotorWithVariableSpeed-L9110S.jpg" width="70%" height="70%">  
+<img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/13-StepperMotorWithVariableSpeed/13-StepperMotorWithVariableSpeed-L9110S.jpg" width="100%" height="100%">  
 
 ## Schematic UNL2003
-<img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/13-StepperMotorWithVariableSpeed/13-StepperMotorWithVariableSpeed-UNL2003.jpg" width="70%" height="70%"> 
+<img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/13-StepperMotorWithVariableSpeed/13-StepperMotorWithVariableSpeed-UNL2003.jpg" width="75%" height="75%"> 
 
 ## Code 
 ```C++
@@ -60,7 +60,7 @@ void loop() {
 
 # Adafruit MotorShield V2 at I2C‐Bus<a id='2'/>
 ## Schematic
-<img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/13-StepperMotorWithVariableSpeed/13-StepperMotorWithVariableSpeed-AdafruitMotorShieldV2.jpg" width="70%" height="70%">  
+<img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/13-StepperMotorWithVariableSpeed/13-StepperMotorWithVariableSpeed-AdafruitMotorShieldV2.jpg" width="80%" height="80%">  
 
 ## Code 
 ```C++
