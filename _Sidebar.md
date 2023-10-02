@@ -24,3 +24,4 @@
 https://github.com/GSTCH/SketchMadeEASY/wiki/Example-10%E2%80%90Main-Motor-turns-between-limit-switches,-second-follows)
 * [11-Two motors, one turns after the other](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-11%E2%80%90Two-motors,-one-turns-after-the-other)
 * [12-Servo360 controlled by a Joystick](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-12%E2%80%90Servo360-controlled-by-a-Joystick)
+* [13-Stepper motor with variable speed](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-13%E2%80%90Stepper-motor-with-variable-speed)
