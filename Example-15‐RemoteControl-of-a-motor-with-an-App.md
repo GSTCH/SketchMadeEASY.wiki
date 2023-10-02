@@ -1,4 +1,5 @@
-The **Sketch Made EASY** classes support a RemoteControl App with the same functions as the FlySky FS-i6X (10-channel). Few more code is required to include these into a sketch. If **Sketch Made EASY** is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Examples/15-MotorControlledByApp".
+The **Sketch Made EASY** classes support a RemoteControl App with the same functions as the FlySky FS-i6X (10-channel). Few more code is required to include these into a sketch.  
+If **Sketch Made EASY** is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Examples/15-MotorControlledByApp".
 
 # Schematic
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Arduino/Example/15-MotorControlledByApp/15-MotorControlledByApp.jpg" width="80%" height="80%">  
