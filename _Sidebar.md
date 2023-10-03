@@ -11,6 +11,8 @@
 *Actuator*  
 *Condition*  
 *Relation*  
+*RemoteControl*  
+*Common*  
 
 **Sketches**  
 *Templates*  
