@@ -28,3 +28,4 @@ https://github.com/GSTCH/SketchMadeEASY/wiki/Example-10%E2%80%90Main-Motor-turns
 * [14-RemoteControl of a motor with FlySky FS-i6X](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-14%E2%80%90RemoteControl-of-a-motor-with-FlySky-FS%E2%80%90i6X)
 * [15-RemoteControl of a motor with an App](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-15%E2%80%90RemoteControl-of-a-motor-with-an-App)
 * [16-EncoderMotor and LED controlled by FlySky-RemoteControl](https://github.com/GSTCH/SketchMadeEASY/wiki/16%E2%80%90EncoderMotor-and-LED-controlled-by-FlySky-FS%E2%80%90i6X%E2%80%90RemoteControl)
+* [17-Servo position in relation to a potentiometer](https://github.com/GSTCH/SketchMadeEASY/wiki/17%E2%80%90Servo-position-in-relation-to-a-potentiometer)
