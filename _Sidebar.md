@@ -31,3 +31,4 @@ https://github.com/GSTCH/SketchMadeEASY/wiki/Example-10%E2%80%90Main-Motor-turns
 * [17-Servo position in relation to a potentiometer](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-17%E2%80%90Servo-position-in-relation-to-a-potentiometer)
 * [18-Stepper angle controlled by joystick](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-18-%E2%80%90-Stepper-angle-controlled-by-joystick)
 * [19-Buzzer tone in relation to distance](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-19-%E2%80%90-Buzzer-tone-in-relation-to-distance)
+* [20-Dependent input](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-20%E2%80%90Dependent-input)
