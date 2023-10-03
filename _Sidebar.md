@@ -6,6 +6,12 @@
 * [Increase FlySky FS‐i6X from 6 to 10 channels](https://github.com/GSTCH/SketchMadeEASY/wiki/Increase-FlySky-FS%E2%80%90i6X-from-6-to-10-channels)
 * [Install RemoteControl‐App](https://github.com/GSTCH/SketchMadeEASY/wiki/Install-%22Sketch-made-EASY-RemoteControl%22%E2%80%90App)
 
+**Classes**  
+*Input*  
+*Actuator*  
+*Condition*  
+*Relation*  
+
 **Sketches**  
 *Templates*  
 * [01-Empty template](https://github.com/GSTCH/SketchMadeEASY/wiki/Template-01-%E2%80%90-EmptyTemplate)  
