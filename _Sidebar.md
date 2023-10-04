@@ -8,6 +8,8 @@
 
 **Classes**  
 *Input*  
+* [DigitalInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DigitalInput)  
+
 *Actuator*  
 *Condition*  
 *Relation*  
