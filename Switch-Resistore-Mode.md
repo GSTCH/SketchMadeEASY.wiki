@@ -2,7 +2,7 @@ In order for a switch to have a defined voltage, it must be set to a fixed level
 * Pull-up resistor: When the switch is open, the state is HIGH and when the switch is closed, the state is LOW.
 * Pull-down resistor: When the switch is closed the state is LOW, when the switch is open it is HIGH.
 
-**Sketch Made EASY** supports three different modes of switching resistor:
+With Arduino library the mode is set by [pinMode](https://www.arduino.cc/reference/de/language/functions/digital-io/pinmode/). **Sketch Made EASY** supports three different SwitchResistorModes:
 
 # PullDownInternal 
 This variant does not require any additional resistance. It is the default value or can be set with the value smPullDownInternal or 0.<BR>
