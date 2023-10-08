@@ -1,5 +1,6 @@
 **Wiki**
 * [Home](https://github.com/GSTCH/SketchMadeEASY/wiki)
+* [Switch resistor mode](https://github.com/GSTCH/SketchMadeEASY/wiki/Switch-Resistore-Mode)
 
 **Getting started**
 * [Install library](https://github.com/GSTCH/SketchMadeEASY/wiki/Install-library)
