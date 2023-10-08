@@ -9,6 +9,7 @@
 **Classes**  
 *Input*  
 * [DigitalInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DigitalInput)  
+* [VariableInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-VariableInput)
 
 *Actuator*  
 *Condition*  
