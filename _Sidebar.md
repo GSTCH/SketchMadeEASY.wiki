@@ -10,7 +10,7 @@
 **Classes**  
 *Input*  
 * [DigitalInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DigitalInput)  
-* [LoopButton](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-LoopButton)
+* [LoopSwitch](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-LoopSwitch)
 * [Switch2Position](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Switch2Position)
 * [Switch3Position](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Switch3Position)
 * [Timer](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Timer)
