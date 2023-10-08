@@ -11,6 +11,7 @@
 *Input*  
 * [DigitalInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DigitalInput)  
 * [Switch2Position](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Switch2Position)
+* [Switch3Position](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Switch3Position)
 * [VariableInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-VariableInput)
 
 *Actuator*  
