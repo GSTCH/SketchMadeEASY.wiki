@@ -13,6 +13,7 @@
 * [Switch2Position](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Switch2Position)
 * [Switch3Position](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Switch3Position)
 * [Timer](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Timer)
+* [ToggleSwitch](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-ToggleSwitch)
 * [VariableInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-VariableInput)
 
 *Actuator*  
