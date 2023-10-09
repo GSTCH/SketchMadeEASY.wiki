@@ -3,7 +3,7 @@
 | Topic | Specification |
 | :----- | :----- |
 | Description | Represent an analog input pin (e.g. potentiometer).<BR>Define the pin A0...Ax into constructor.<BR>To filter the smallest changes, there is the ConsideredMinChange parameter. Changes less than or equal to this value are suppressed.|
-| Constructor | ** VariableInput (int Pin, int ConsideredMinChange)**<BR><u>Parameter</u><BR>`Pin:` Pin number<BR>`ConsideredMinChange:` Optinal with default is 5. The logic ignores changes less than or equal than this value.|
+| Constructor | ** VariableInput (int Pin, int ConsideredMinChange)**<BR><u>Parameter</u><BR>`Pin:` Pin number<BR>`ConsideredMinChange:` Optional with default is 5. The logic ignores changes less than or equal than this value.|
 | Range | 0…1023 |
 | Const  | |
 | Samples| VariableInput* input = new VariableInput(A1);<BR>VariableInput* input = new VariableInput(A2, 10); |
