@@ -10,6 +10,7 @@
 **Classes**  
 *Input*  
 * [DigitalInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DigitalInput)  
+* [Inverter](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Inverter)
 * [LoopSwitch](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-LoopSwitch)
 * [MonoFlop](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-MonoFlop)
 * [Switch2Position](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Switch2Position)
