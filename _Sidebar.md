@@ -11,6 +11,7 @@
 *Input*  
 * [DigitalInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DigitalInput)  
 * [Inverter](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Inverter)
+* [IteratorValue](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-IteratorValue)
 * [JoystickAxis](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-JoystickAxis)
 * [LoopSwitch](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-LoopSwitch)
 * [MonoFlop](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-MonoFlop)
