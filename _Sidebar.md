@@ -10,6 +10,7 @@
 **Classes**  
 *Input*  
 * [DigitalInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DigitalInput)  
+* [FixValue](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-FixValue)
 * [Inverter](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Inverter)
 * [IteratorValue](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-IteratorValue)
 * [JoystickAxis](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-JoystickAxis)
