@@ -25,6 +25,8 @@
 
 *Actuator*  
 *Condition*  
+* [CompareCondition](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-CompareCondition)
+
 *Relation*  
 *RemoteControl*  
 *Common*  
