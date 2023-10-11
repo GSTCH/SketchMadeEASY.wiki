@@ -30,6 +30,8 @@
 * [LogicCondition](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-LogicCondition)
 
 *Relation*  
+* [Relation1to1](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Relation1to1)
+
 *RemoteControl*  
 *Common*  
 
