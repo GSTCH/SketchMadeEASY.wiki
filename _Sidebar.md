@@ -25,6 +25,7 @@
 
 *Actuator*  
 * [DigitalOutput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DigitalOutput)
+* [MotorI2C](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-MotorI2C)
 * [VariableOutput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-VariableOutput)
 
 *Condition*  
