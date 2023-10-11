@@ -26,6 +26,7 @@
 *Actuator*  
 *Condition*  
 * [CompareCondition](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-CompareCondition)
+* [ElseCondition](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-ElseCondition)
 * [LogicCondition](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-LogicCondition)
 
 *Relation*  
