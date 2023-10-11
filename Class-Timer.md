@@ -6,4 +6,4 @@
 | Range | 0…1 |
 | Const  | `0:` Timer::Low, Timer::Off<BR>`1:` Timer::High, Timer::On |
 | Samples| Timer* timer = new Timer(1000, true);<BR>Timer* timer = new Timer(1000, false, 10); |
-| Examples |[ Example 04‐Blinking LED]( https://github.com/GSTCH/SketchMadeEASY/wiki/Example-04-%E2%80%90-Blinking-LED)<BR>[ Example 21‐Else condition]( https://github.com/GSTCH/SketchMadeEASY/wiki/Example-21%E2%80%90Else-condition)  |
+| Examples |[ Example 04‐Blinking LED]( https://github.com/GSTCH/SketchMadeEASY/wiki/Example-04-%E2%80%90-Blinking-LED)<BR>[ Example 21‐Else condition]( https://github.com/GSTCH/SketchMadeEASY/wiki/Example-21%E2%80%90Alternate-blink)  |
