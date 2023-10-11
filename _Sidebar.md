@@ -25,6 +25,7 @@
 
 *Actuator*  
 * [DigitalOutput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DigitalOutput)
+* [VariableOutput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-VariableOutput)
 
 *Condition*  
 * [CompareCondition](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-CompareCondition)
