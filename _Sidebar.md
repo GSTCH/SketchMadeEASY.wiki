@@ -26,6 +26,7 @@
 *Actuator*  
 *Condition*  
 * [CompareCondition](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-CompareCondition)
+* [LogicCondition](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-LogicCondition)
 
 *Relation*  
 *RemoteControl*  
@@ -33,7 +34,7 @@
 
 **Sketches**  
 *Templates*  
-* [01-Empty template](https://github.com/GSTCH/SketchMadeEASY/wiki/Template-01-%E2%80%90-EmptyTemplate)  
+* [01-Empty template](https://github.com/GSTCH/SketchMadeEASY/wiki/Template-01-%E2%80%90-EmptyTemplate)
 
 *Examples*  
 * [01-Switch and Lamp](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-01-%E2%80%90-Switch-and-Lamp)  
