@@ -1,7 +1,7 @@
 # MotorL298
 | Topic | Specification |
 | :----- | :----- |
-| Description | This class controls a rotating drive. The motor is controlled with a L298N H-bridge. This is able to control up to 2 motors. It uses a digital and a PWM pin to control one motor. The digital pin defines the direction, the PWM the speed. Create two object of this class to control both motors. |
+| Description | This class controls a rotating drive. The motor is controlled with a L298N H-bridge. This is able to control up to 2 motors. It uses a digital and a PWM pin to control one motor. The digital pin defines the direction, the PWM the speed. Create two objects of this class to control both motors. |
 | Constructor | **MotorL298(int DirectionPin, int SpeedPin)**<BR><u>Parameter</u><BR>`DirectionPin:` Digital (Out) Pin<BR>` SpeedPin:` Digital (Out) Pin with PWM.| 
 | Range | 0…255 |
 | Samples| MotorL298* motor = new MotorL298(12, 10);|
