@@ -1,0 +1,8 @@
+# MotorL9110
+| Topic | Specification |
+| :----- | :----- |
+| Description | This class controls a rotating drive. The motor is controlled with a L9110S H-bridge. This is able to control up to 2 motors. It uses two PWM pins (one per direction of rotation) to control one motor. Create two objects of this class to control both motors.|
+| Constructor | **MotorL9110(int PinA, int PinB)**<BR><u>Parameter</u><BR>`PinA:` Digital (Out) Pin with PWM for direction of rotation 1<BR>`PinB:` Digital (Out) Pin with PWM for direction of rotation 2. | 
+| Range | 0…255 |
+| Samples| MotorL9110* motor = new MotorL9110(11, 12);|
+| Examples | [05‐Motor fix speed, direction‐switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-05-%E2%80%90-Motor-fix-speed,-On-Off%E2%80%90Switch)<BR>[06‐Motor variable speed, direction‐switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-06%E2%80%90Motor-variable-speed,-On-Off%E2%80%90Switch)<BR>[07‐Motor variable speed, direction‐ and main‐switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-07%E2%80%90Motor-variable-speed,-direction%E2%80%90-and-main%E2%80%90switch)<BR>[08‐Motor toggles between limit switches](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-08%E2%80%90Motor-toggles-between-Limit%E2%80%90Switches)<BR>[09‐Motor toggles between limit switches, main switch](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-09%E2%80%90Motor-toggles-between-limit-switches,-main-switch)<BR>[11-Two motors, one turns after the other](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-11%E2%80%90Two-motors,-one-turns-after-the-other)<BR>[15-RemoteControl of a motor with an App](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-15%E2%80%90RemoteControl-of-a-motor-with-an-App) |
