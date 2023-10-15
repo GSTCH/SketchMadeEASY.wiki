@@ -159,7 +159,7 @@ void setup() {
   //((*** Initialize: Configure your sketch here....
 
   //** Create actuator:
-  //MotorL9110* motor = new MotorL9110(MOTOR_PINA1, MOTOR_PINB1);
+  MotorL9110* motor = new MotorL9110(MOTOR_PINA1, MOTOR_PINB1);
 
   //** Create input:
   // Create input direction switch
