@@ -1,4 +1,4 @@
-# UltrasonicRangefinder
+# Input UltrasonicRangefinder
 | Topic | Specification |
 | :----- | :----- |
 | Description | A common Ultrasonic Rangefinders such as the HY-SRF05. Value (distance) in cm.<BR>**Sketch Made EASY** automatically scales the input to the actuators. The value range of the input is required for this. This range is given for most inputs. When measuring distances, these vary depending on the use. Therefore, the distance range can be defined by MinValue and MaxValue.|
