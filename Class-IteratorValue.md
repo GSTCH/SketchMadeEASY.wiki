@@ -1,4 +1,4 @@
-# IteratorValue
+# Input IteratorValue
 | Topic | Specification |
 | :----- | :----- |
 | Description | Iterator steps by StepWidth between FromValue and ToValue. <BR>ECycleMode defines the kind and direction.<BR>StepTimeWidthMSec defines the duration of each step.<BR>Used e.g. to tests motors from MinSpeed to MaxSpeed, Servo between two angles, ....|
