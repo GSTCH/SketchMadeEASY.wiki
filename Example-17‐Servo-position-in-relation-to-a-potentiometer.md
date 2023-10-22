@@ -4,6 +4,7 @@ Various types of servo classes are availebale. The main reason is a conflict of 
 * Serv0360T1 (use Interrupt1)
 * Servo360T2 (use Interrupt2).
 * ServoPwm (use no interrupt, reconfigure PWM signal, only works with Uno)  
+* ServoI2C (use PWM-Shield over I2C)
 
 Below are schematic and code examples for these classes.
 
