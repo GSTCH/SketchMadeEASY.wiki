@@ -1,4 +1,4 @@
-# EncoderMotorI2C
+# Actuator EncoderMotorI2C
 | Topic | Specification |
 | :----- | :----- |
 | Description | This class controls a rotating drive. The motor is controlled with an [Adafruit Motor Shield Version 2](https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/overview). This is able to control up to 4 motors. It’s connected via I2C Bus. Up to 32 are stackable.<BR>An encoder motor has a rotary encoder to control the speed. The logic contains a [PID regulator](https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller) to hold the speed on the demanded value.<BR>**Sketch Made EASY** supports up to 6 encoders in a sketch. This means that up to 6 encoder motors can be operated at the same time.|
