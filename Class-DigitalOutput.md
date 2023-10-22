@@ -1,4 +1,4 @@
-# DigitalOutput
+# Actuator DigitalOutput
 | Topic | Specification |
 | :----- | :----- |
 | Description | Represent a digital output pin. Used to turn objects on and off (e.g. LED, motor, relais, …).|
