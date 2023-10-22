@@ -1,4 +1,4 @@
-# FixValue
+# Input FixValue
 | Topic | Specification |
 | :----- | :----- |
 | Description | Represent a fix value<BR>**Sketch Made EASY** automatically scales the input to the actuators. The value range of the input is required for this. This range is given for most inputs. For FixValue the range can be defined by MinValue and MaxValue.|
