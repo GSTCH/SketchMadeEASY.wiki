@@ -1,4 +1,4 @@
-# MotorL9110
+# Actuator MotorL9110
 | Topic | Specification |
 | :----- | :----- |
 | Description | This class controls a rotating drive. The motor is controlled with a L9110S H-bridge. This is able to control up to 2 motors. It uses two PWM pins (one per direction of rotation) to control one motor. Create two objects of this class to control both motors.|
