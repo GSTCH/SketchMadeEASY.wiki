@@ -1,4 +1,4 @@
-# Switch2Position
+# Input Switch2Position
 | Topic | Specification |
 | :----- | :----- |
 | Description | Switch with two position (e.g. On/Off-Switch).<BR>Use one diginal input pin, set in the constructor. Optional is a debounce time (duration to ignore any changes after LOW/HIGH or HIGH/LOW change).<BR>This classes support the [SwitchResistoreMode](https://github.com/GSTCH/SketchMadeEASY/wiki/Switch-Resistore-Mode), set in the constructor. Default is internal pullup.<BR>For switch with 3 position (e.g. Forward/Off/Backward) see class [Switch3Positon](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Switch3Position) |
