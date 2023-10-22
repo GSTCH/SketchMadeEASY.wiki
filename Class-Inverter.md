@@ -1,4 +1,4 @@
-# Inverter
+# Input Inverter
 | Topic | Specification |
 | :----- | :----- |
 | Description | Tool class to invert the sign of an input.|
