@@ -1,7 +1,7 @@
 Servo, the angled is controlled by a potentiometer. If **Sketch Made EASY** is installed, it can be opened via menu: "File:/Example/SketchMadeEASY/Examples/17-ServoPositionInRelationToPotentiometer".
 
 Various types of servo classes are availebale. The main reason is a conflict of the timer interrupts, e.g. Log via Serial0 and MotorServoT1 is not possible at the same time. This classes exists:
-* Serv0360T1 (use Interrupt1)
+* Servo360T1 (use Interrupt1)
 * Servo360T2 (use Interrupt2).
 * ServoPwm (use no interrupt, reconfigure PWM signal, only works with Uno)  
 * ServoI2C (use PWM-Shield over I2C)
