@@ -1,4 +1,4 @@
-# MotorI2C
+# Actuator MotorI2C
 | Topic | Specification |
 | :----- | :----- |
 | Description | This class controls a DC motor by an [Adafruit Motor Shield Version 2]( https://learn.adafruit.com/adafruit-motor-shield-v2-for-arduino/overview). This is able to control up to 4 motors. It’s connected via I2C Bus. Up to 32 are stackable. It's the only motor shield to control 4 (or more) motors with an Arduino UNO.|
