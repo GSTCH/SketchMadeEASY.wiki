@@ -1,4 +1,4 @@
-# Timer
+# Input Timer
 | Topic | Specification |
 | :----- | :----- |
 | Description | Tool class with no real input. The value toggles between 0 and 1 in a defined time interval. |
