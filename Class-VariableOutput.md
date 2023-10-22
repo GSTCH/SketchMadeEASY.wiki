@@ -1,4 +1,4 @@
-# VariableOutput
+# Actuator VariableOutput
 | Topic | Specification |
 | :----- | :----- |
 | Description | Represent an analog output pin (PWM). Check board type to know the PINs able to make an [analog/PWM](https://www.arduino.cc/reference/en/language/functions/analog-io/analogwrite) signal.|
