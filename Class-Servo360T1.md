@@ -1,0 +1,9 @@
+# Actuator Servo360T1
+| Topic | Specification |
+| :----- | :----- |
+| Description | This class controls a rotation drive. It controls a continuously rotating servo using Timer INT1.<BR>**Sketch Made EASY** includes an auto map from input to actuator. The class map the range of the assigned input (via relation) to a speed.|
+| Constructor | **Servo360T1(int Pin)**<BR><u>Parameter</u><BR>`Pin:` Digital (Out) Pin with PWM | 
+| Range | 0…255 |
+| Samples| Servo360T1* servo = new Servo360T1(9); |
+| Examples |[Example 12‐Servo360 controlled by a Joystick](https://github.com/GSTCH/SketchMadeEASY/wiki/Example-12%E2%80%90Servo360-controlled-by-a-Joystick) |
+| Advanced  | Some servos don’t stop. They need an adjustment of the [pulse duration](https://en.wikipedia.org/wiki/Servo_control#:~:text=Generally%2C%20the%20minimal%20pulse%20will,will%20be%202%20ms%20wide.). For this it exist a constructor.<BR>**MotorServo360T1(int Pin, int MaxForwardMillis, int StopMillis, int MaxBackwardMillis)**<BR><u>Parameter</u><BR>`MaxForwardMillis: ` Default 2000ms<BR>`StopMillis:` Default 1500ms<BR>`MaxBackwardMillis:` Default 1000ms |
