@@ -1,4 +1,4 @@
-# MonoFlop
+# Input MonoFlop
 | Topic | Specification |
 | :----- | :----- |
 | Description | Defined duration depends on the value of the digital pin. The duration of high and low can be configured by LowDelay and HighDelay. There are different state values when pin change<BR><img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Resource/Images/Common/MonoFlopValues.png" width="100%" height="100%"><BR>Optional is a debounce time (duration to ignore any changes after LOW/HIGH or HIGH/LOW change).<BR>This classes support the [SwitchResistoreMode](https://github.com/GSTCH/SketchMadeEASY/wiki/Switch-Resistore-Mode), set in the constructor. Default is internal pullup. |
