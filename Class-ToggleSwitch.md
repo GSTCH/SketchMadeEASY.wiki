@@ -1,4 +1,4 @@
-# ToggleSwitch
+# Input ToggleSwitch
 | Topic | Specification |
 | :----- | :----- |
 | Description | The value toggles between 0 and 1. The value changes when one of the pins goes to high. PinDirection1 set value to 0, PinDirection2 set value to 1. Use this class e.g. to toggle a motor between to limit switches.<BR>Optional is a debounce time (duration to ignore any changes after LOW/HIGH or HIGH/LOW change).<BR>This classes support the [SwitchResistoreMode]( https://github.com/GSTCH/SketchMadeEASY/wiki/Switch-Resistore-Mode), set in the constructor. Default is internal pullup.|
