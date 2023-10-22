@@ -1,4 +1,4 @@
-# DigitalInput
+# Input DigitalInput
 
 | Topic | Specification |
 | :----- | :----- |
