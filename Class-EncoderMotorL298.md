@@ -1,4 +1,4 @@
-# EncoderMotorL298
+# Actuator EncoderMotorL298
 | Topic | Specification |
 | :----- | :----- |
 | Description | This class controls a rotating drive. The motor is controlled with a L298N H-bridge. This is able to control up to 2 motors. It uses a digital and a PWM pin to control one motor. The digital pin defines the direction, the PWM the speed. Create two objects of this class to control both motors. <BR>An encoder motor has a rotary encoder to control the speed. The logic contains a [PID regulator](https://en.wikipedia.org/wiki/Proportional%E2%80%93integral%E2%80%93derivative_controller) to hold the speed on the demanded value.<BR>**Sketch Made EASY** supports up to 6 encoders in a sketch. This means that up to 6 encoder motors can be operated at the same time.|
