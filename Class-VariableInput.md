@@ -1,4 +1,4 @@
-# VariableInput
+# Input VariableInput
 
 | Topic | Specification |
 | :----- | :----- |
