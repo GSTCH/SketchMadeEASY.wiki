@@ -26,6 +26,7 @@
 *Actuator*  
 * [DigitalOutput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DigitalOutput)
 * [EncoderMotorI2C](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-EncoderMotorI2C)
+* [EncoderMotorL298](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-EncoderMotorL298)
 * [MotorI2C](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-MotorI2C)
 * [MotorL298](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-MotorL298)
 * [MotorL9110](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-MotorL9110)
