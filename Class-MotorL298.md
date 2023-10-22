@@ -1,4 +1,4 @@
-# MotorL298
+# Actuator MotorL298
 | Topic | Specification |
 | :----- | :----- |
 | Description | This class controls a rotating drive. The motor is controlled with a L298N H-bridge. This is able to control up to 2 motors. It uses a digital and a PWM pin to control one motor. The digital pin defines the direction, the PWM the speed. Create two objects of this class to control both motors. |
