@@ -1,4 +1,4 @@
-# JoystickAxis
+# Input JoystickAxis
 | Topic | Specification |
 | :----- | :----- |
 | Description | Represent a joystichAxis. This is a variable (analog input) with auto calibration during startup. Value=0 is the centre position, value itself is +/-255.<BR>In the middle there is a dead zone where all changes are ignored<BR>To filter the smallest changes, there is the ConsideredMinChange parameter. Changes less than or equal to this value are suppressed. |
