@@ -1,4 +1,4 @@
-# LoopSwitch
+# Input LoopSwitch
 | Topic | Specification |
 | :----- | :----- |
 | Description | A shift register control by a a signal (e.g. button): The value iterate through a defined range (MIN...MAX). When pin goes to high the value increases by step width. When pin is low the value is low as well.<BR>Optional is a debounce time (duration to ignore any changes after LOW/HIGH or HIGH/LOW change).<BR>This classes support the [Switch-Resistore-Mode](https://github.com/GSTCH/SketchMadeEASY/wiki/Switch-Resistore-Mode-(PinMode)), set in the constructor. Default is internal pullup. |
