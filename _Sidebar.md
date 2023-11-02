@@ -50,6 +50,8 @@
 * [Relation1to1](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Relation1to1)
 
 *RemoteControl*  
+* [FlySky](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-FylSky)
+
 *Common*  
 
 **Sketches**  
