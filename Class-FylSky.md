@@ -1,0 +1,10 @@
+# RemoteControl FlySky
+| Topic | Specification |
+| :----- | :----- |
+| Description | This class represent a FlySky FS-i6X. This remote control can configured to 10 channels ([Link](https://github.com/GSTCH/SketchMadeEASY/wiki/Increase-FlySky-FS%E2%80%90i6X-from-6-to-10-channels)). All channels are available as input. <BR><img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Resource/Images/GettingStarted/FlySky_Description.png" width="60%" height="60%"><BR><ul><li>2 Joystick, each with two JoystickAxis</li><li>2 Potentiometer (VrA and VrB)</li><li>3 Switch with 2 Position (SwA, SwB, SwD)</li><li>1 Switch with 3 Position (SwC)</li></ul>|
+| Constructor | **FlySky(EHardwareSerialMode HardwareSerialMode)**<BR><u>Parameter</u><BR>`HardwareSerialMode:` Works only with HardwareSerial ([Link](https://www.arduino.cc/reference/en/language/functions/communication/serial/)). Choose one of enumeration <BR><ul><li>scHard</li><li>scHard1</li><li> scHard2</li><li>scHard3</li><ul>| 
+| Range | JoystickAxis: -255 … 255<BR>VariableInput: 0…1023<BR>Switch2Position: 0…1<BR>Switch3Position: 0…2 |
+| Samples| FlySky\* flySky = new FlySky(scHard1);
+| Examples | [14‐RemoteControl of a motor with FlySky FS‐i6X]( https://github.com/GSTCH/SketchMadeEASY/wiki/Example-14%E2%80%90RemoteControl-of-a-motor-with-FlySky-FS%E2%80%90i6X)<BR>[16‐EncoderMotor and LED controlled by FlySky FS‐i6X‐RemoteControl]( https://github.com/GSTCH/SketchMadeEASY/wiki/Example-16%E2%80%90EncoderMotor-and-LED-controlled-by-FlySky-FS%E2%80%90i6X%E2%80%90RemoteControl) |
+| Usage | **RemoteInput* getControl(ERcControl Control)**<BR><u>Parameter</u><BR>`rcJoystick1X/0:` JobstickAxis<BR>`rcJoystick1Y/0:` JobstickAxis<BR>`rcJoystick2X/0:` JobstickAxis<BR>`rcJoystick1Y/0:` JobstickAxis<BR>`rcVrA/4:` VariableInput<BR>`rcVrB/5:` VariableInput<BR>`rcSwA/6:` Switch2Position<BR>`rcSwB/7`: Switch2Position<BR>`rcSwC/8:`Switch3Position<BR>`rcSwD/9:` Switch2Position| 
+|Advanced | It’s possible to enable the flysky with a condition. For this it existing a constructor with an additional condition parameter:<BR> **FlySky(EHardwareSerialMode HardwareSerialMode, Condition\* ConditionWhenEnabled)** |
