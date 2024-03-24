@@ -9,7 +9,7 @@ This variant does not require any additional resistance. It is the default value
 * Switch open: Value is HIGH (5V)
 * Switch closed: Value is LOW (0V)
 
-<img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Resource/Images/Common/Switch%2CPulldownInternal_Breadboard.jpg" width="60%" height="60%">
+<img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Resource/Images/Common/Switch%2C%20PulldownInternal_Breadboard.jpg" width="60%" height="60%">
 <img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Resource/Images/Common/Switch%2CPulldownInternal_Circuit.jpg" width="30%" height="30%">  
 
 # PullDownExternal 
