@@ -1,0 +1,7 @@
+# CrawlerSteering
+| Topic | Specification |
+| :----- | :----- |
+| Description | **Sketch Made EASY** combines inputs with actuators through logic. This class contains the logic to steering a tracked vehicle. This requires two joystick axis (as input) and two motors (left and right side as output). With a condition it's possible to enable or disable the logic.<BR><img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Resource/Images/GettingStarted/CrawlerSteeringJoystickMovement.jpg" width="70%" height="70%"><BR>Movement of the motors depending on the joystick position. The red area is the normal drive, the green is the pivot turn. The area width of the pivot turn is a parameter of the constructor. This also defines a 0-area. |
+| Constructor | **CrawlerSteering(Condition\* Condition, Actuator\* ActuatorLeft, Actuator\* ActuatorRight, Input\* AxisX, Input\* AxisY, int PivotWidth)**<BR><u>Parameter</u><BR>`Condition:` Condition when the relation is active<BR>`ActuatorLeft:` Left motor<BR>`ActuatorRight:` Right motor<BR>`AxisX:` Joystick X-Axis<BR>`AxisY:` Joystick Y-Axis<BR>`PivotWidth:` PivotRange/2 |
+| Samples| JoystickAxis* xAxis = new JoystickAxis(A0, false);<BR>JoystickAxis* yAxis = new JoystickAxis(A1, false );<BR>MotorI2C* motorLeft = new MotorI2C(1);<BR>MotorI2C* motorRight = new MotorI2C(2);<BR>CrawlerSteering* crawlerSteering = new CrawlerSteering(NULL, motorLeft, motorRight, xAxis, yAxis, 20);|
+| Examples | Look test "80-CrawlerSteering" |
