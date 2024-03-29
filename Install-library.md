@@ -46,8 +46,3 @@ The release compiles with error when used together with Servo of the Arduino lib
 
 and instal package into the IDE by "Menu:/Sketch/Include Libriary -> Add Zip Library..."  
 
-### DifferentialSteering  
-https://github.com/edumardo/DifferentialSteering  
-![](https://github.com/GSTCH/SketchMadeEASY/blob/main/Resource/Images/GettingStarted/GitHub_Download%2CDifferentialSteering.png)  
-
-and instal package into the IDE by "Menu:/Sketch/Include Libriary -> Add Zip Library..."  
