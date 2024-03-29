@@ -1,4 +1,4 @@
-# CrawlerSteering
+# Relation CrawlerSteering
 | Topic | Specification |
 | :----- | :----- |
 | Description | **Sketch Made EASY** combines inputs with actuators through logic. This class contains the logic to steering a tracked vehicle. This requires two joystick axis (as input) and two motors (left and right side as output). With a condition it's possible to enable or disable the logic.<BR><img src="https://github.com/GSTCH/SketchMadeEASY/blob/main/Resource/Images/GettingStarted/CrawlerSteeringJoystickMovement.jpg" width="70%" height="70%"><BR>Movement of the motors depending on the joystick position. The red area is the normal drive, the green is the pivot turn. The area width of the pivot turn is a parameter of the constructor. This also defines a 0-area. |
