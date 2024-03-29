@@ -49,6 +49,7 @@
 
 *Relation*  
 * [Relation1to1](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Relation1to1)
+* [CrawlerSteering](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-CrawlerSteering)
 
 *RemoteControl*  
 * [FlySky](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-FylSky)
