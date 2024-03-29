@@ -25,6 +25,7 @@
 * [VariableInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-VariableInput)
 
 *Actuator*  
+* [Buzzer](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Buzzer)
 * [DigitalOutput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DigitalOutput)
 * [EncoderMotorI2C](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-EncoderMotorI2C)
 * [EncoderMotorL298](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-EncoderMotorL298)
