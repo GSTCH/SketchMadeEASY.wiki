@@ -10,6 +10,7 @@
 **Classes**  
 *Input*  
 * [Calculate](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Calculate)
+* [DependentInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DependentInput)
 * [DigitalInput](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-DigitalInput)  
 * [FixValue](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-FixValue)
 * [Inverter](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Inverter)
