@@ -32,6 +32,7 @@
 * [MotorI2C](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-MotorI2C)
 * [MotorL298](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-MotorL298)
 * [MotorL9110](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-MotorL9110)
+* [MotorStepperRotateI2C](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-MotorStepperRotateI2C)
 * [Servo360I2C](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Servo360I2C)
 * [Servo360PWM](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Servo360PWM)
 * [Servo360T1](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Servo360T1)
