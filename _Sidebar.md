@@ -37,6 +37,7 @@
 * [Servo360T1](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Servo360T1)
 * [Servo360T2](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-Servo360T2)
 * [ServoPWM](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-ServoPWM)
+* [ServoStepperPositionI2C](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-ServoStepperPositionI2C)
 * [ServoI2C](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-ServoI2C)
 * [ServoT1](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-ServoT1)
 * [ServoT2](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-ServoT2)
