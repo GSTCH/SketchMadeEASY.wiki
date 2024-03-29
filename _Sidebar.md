@@ -53,6 +53,7 @@
 
 *RemoteControl*  
 * [FlySky](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-FylSky)
+* [AppInventor](https://github.com/GSTCH/SketchMadeEASY/wiki/Class-AppInventor)
 
 *Common*  
 
