@@ -17,16 +17,16 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   //** Create actuator:
-  MotorI2C* motor = new MotorI2C(MOTOR_NUMBER);
+  Actuator* motor = new MotorI2C(MOTOR_NUMBER);
 
   //** Define Input
   // RemoteControl, connected with iBus.
-  FlySky* flySky = new FlySky(scHard2);
+  RemoteControl* flySky = new FlySky(scHard2);
 
   //** Define logic with condition and relation
   // No condition (NULL) because the relation is always active. 
   // With GetControl the FlySky class creates the input control and returns its pointer. 
-  Relation1to1* relationFlySkyToMotor = new Relation1to1(NULL, motor, flySky->getControl(rcJoystick1Y));
+  Relation* relationFlySkyToMotor = new Relation1to1(NULL, motor, flySky->getControl(rcJoystick1Y));
   // ***))
 
   // Initialize control
@@ -59,16 +59,16 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   //** Create actuator:
-  MotorL9110* motor = new MotorL9110(MOTOR_PINA1, MOTOR_PINB1);
+  Actuator* motor = new MotorL9110(MOTOR_PINA1, MOTOR_PINB1);
 
   //** Define Input
   // RemoteControl, connected with iBus.
-  FlySky* flySky = new FlySky(scHard2);
+  RemoteControl* flySky = new FlySky(scHard2);
 
   //** Define logic with condition and relation
   // No condition (NULL) because the relation is always active. 
   // With GetControl the FlySky class creates the input control and returns its pointer. 
-  Relation1to1* relationFlySkyToMotor = new Relation1to1(NULL, motor, flySky->getControl(rcJoystick1Y));
+  Relation* relationFlySkyToMotor = new Relation1to1(NULL, motor, flySky->getControl(rcJoystick1Y));
   // ***))
 
   // Initialize control
@@ -99,16 +99,16 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   //** Create actuator:
-  MotorL298* motor = new MotorL298(MOTOR_DIRECTIONPIN, MOTOR_SPEEDPIN);
+  Actuator* motor = new MotorL298(MOTOR_DIRECTIONPIN, MOTOR_SPEEDPIN);
 
   //** Define Input
   // RemoteControl, connected with iBus.
-  FlySky* flySky = new FlySky(scHard2);
+  RemoteControl* flySky = new FlySky(scHard2);
 
   //** Define logic with condition and relation
   // No condition (NULL) because the relation is always active. 
   // With GetControl the FlySky class creates the input control and returns its pointer. 
-  Relation1to1* relationFlySkyToMotor = new Relation1to1(NULL, motor, flySky->getControl(rcJoystick1Y));
+  Relation* relationFlySkyToMotor = new Relation1to1(NULL, motor, flySky->getControl(rcJoystick1Y));
   // ***))
 
   // Initialize control
