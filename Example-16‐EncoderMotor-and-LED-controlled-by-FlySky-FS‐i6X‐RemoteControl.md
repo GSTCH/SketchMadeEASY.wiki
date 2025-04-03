@@ -30,26 +30,26 @@ void setup()
    //((*** Initialize: Configure your sketch here....
   //** Define motor controlled by Axis-Joystick of RemoteControl
   //* Create actuator: Encoder gear motor 
-  EncoderMotorL9110* encoderMotor = new EncoderMotorL9110(MOTOR_PINA2, MOTOR_PINB2, ENCA, ENCB, PPR, GEAR_RATIO, 0);
+  Actuator* encoderMotor = new EncoderMotorL9110(MOTOR_PINA2, MOTOR_PINB2, ENCA, ENCB, PPR, GEAR_RATIO, 0);
 
   //* Create input: Input is at RemoteControl FlySky  
-  FlySky* flySky = new FlySky(scHard2);
+  RemoteControl* flySky = new FlySky(scHard2);
 
   //* Define logic with condition and relation
-  Relation1to1* relationMotor = new Relation1to1(NULL, encoderMotor, flySky->getControl(rcJoystick1X));
+  Relation* relationMotor = new Relation1to1(NULL, encoderMotor, flySky->getControl(rcJoystick1X));
 
   //** Define LED controlled by a switch at RC 
   //* Create actuator: LED
-  DigitalOutput* led = new DigitalOutput(LED_PIN);
+  Actuator* led = new DigitalOutput(LED_PIN);
 
   //* Define logic with condition and relation
   // Switch is on, brightness with a Poti on the RC, direct assignement without variable of the RC inputs.
-  CompareCondition* conditionSwitchOn = new CompareCondition(flySky->getControl(rcSwA), OpEQ, RemoteValue::Pos1);
-  Relation1to1* switchOnRelation = new Relation1to1(conditionSwitchOn, led, flySky->getControl(rcVrA));
+  Condition* conditionSwitchOn = new CompareCondition(flySky->getControl(rcSwA), OpEQ, RemoteValue::Pos1);
+  Relation* switchOnRelation = new Relation1to1(conditionSwitchOn, led, flySky->getControl(rcVrA));
 
   // Switch is off
-  CompareCondition* conditionSwitchOff = new CompareCondition(flySky->getControl(rcSwA), OpEQ, RemoteValue::Pos0);
-  Relation1to1* switchOffRelation = new Relation1to1(conditionSwitchOff, led, FixValue::Off());
+  Condition* conditionSwitchOff = new CompareCondition(flySky->getControl(rcSwA), OpEQ, RemoteValue::Pos0);
+  Relation* switchOffRelation = new Relation1to1(conditionSwitchOff, led, FixValue::Off());
   // ***))
 
   // Initialize control
