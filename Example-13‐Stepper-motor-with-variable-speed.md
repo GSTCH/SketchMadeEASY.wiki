@@ -33,15 +33,15 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   //** Define Actuators:
-  MotorStepperRotate* stepper = new MotorStepperRotate(HBRIDGE_PIN1, HBRIDGE_PIN2, HBRIDGE_PIN3, HBRIDGE_PIN4, STEPPER_RESOLUTION);
+  Actuator* stepper = new MotorStepperRotate(HBRIDGE_PIN1, HBRIDGE_PIN2, HBRIDGE_PIN3, HBRIDGE_PIN4, STEPPER_RESOLUTION);
 
   //** Define Input
   // Variable input sets the rotation speed of the motor.
-  VariableInput* poti = new VariableInput(VARIABLE_INPUT_PIN);
+  Input* poti = new VariableInput(VARIABLE_INPUT_PIN);
 
   //** Define logic with condition and relation
   // No condition (NULL) because the relation is always active
-  Relation1to1* relation = new Relation1to1(NULL, stepper, poti);
+  Relation* relation = new Relation1to1(NULL, stepper, poti);
   // ***))
 
   // Initialize control
@@ -82,15 +82,15 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   //** Define Actuators:
-  MotorStepperRotateI2C* stepper = new MotorStepperRotateI2C(STEPPER_NR, STEPPER_RESOLUTION, MAX_CYCLES_PER_SECOND);
+  Actuator* stepper = new MotorStepperRotateI2C(STEPPER_NR, STEPPER_RESOLUTION, MAX_CYCLES_PER_SECOND);
 
   //** Define Input
   // Variable input sets the rotation speed of the motor.
-  VariableInput* poti = new VariableInput(VARIABLE_INPUT_PIN);
+  Input* poti = new VariableInput(VARIABLE_INPUT_PIN);
 
   //** Define logic with condition and relation
   // No condition (NULL) because the relation is always active
-  Relation1to1* relation = new Relation1to1(NULL, stepper, poti);
+  Relation* relation = new Relation1to1(NULL, stepper, poti);
   // ***))
 
   // Initialize control
