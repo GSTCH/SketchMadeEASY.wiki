@@ -26,13 +26,13 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   //** Define Actuators:
-  ServoStepperPositionI2C* stepper = new ServoStepperPositionI2C(STEPPER_NR, STEPPER_RESOLUTION, STEPPER_GEARRATIO, STEPPER_MIN_ANGLE, STEPPER_MAX_ANGLE, STEPPER_RPM);
+  Actuator* stepper = new ServoStepperPositionI2C(STEPPER_NR, STEPPER_RESOLUTION, STEPPER_GEARRATIO, STEPPER_MIN_ANGLE, STEPPER_MAX_ANGLE, STEPPER_RPM);
 
   //** Define Input
-  JoystickAxis* xAxis = new JoystickAxis(JOYSTICK_AXIS_PIN, false);
+  Input* xAxis = new JoystickAxis(JOYSTICK_AXIS_PIN, false);
 
   //** Define logic with condition and relation
-  Relation1to1* relationServo = new Relation1to1(NULL, stepper, xAxis);
+  Relation* relationServo = new Relation1to1(NULL, stepper, xAxis);
   // ***))
 
   // Initialize control
