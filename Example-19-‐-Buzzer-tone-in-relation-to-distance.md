@@ -20,13 +20,13 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   //** Define Input
-  UltrasonicRangefinder* distanceSensor = new UltrasonicRangefinder(ECHO_PIN, TRIGGER_PIN, MEASURE_INTERVAL_MSEC); 
+  Input* distanceSensor = new UltrasonicRangefinder(ECHO_PIN, TRIGGER_PIN, MEASURE_INTERVAL_MSEC); 
   
   //** Define Actuators:
-  Buzzer* buzzer = new Buzzer(BUZZER_PIN, BUZZER_FREQUENCY_MIN, BUZZER_FREQUENCY_MAX);
+  Actuator* buzzer = new Buzzer(BUZZER_PIN, BUZZER_FREQUENCY_MIN, BUZZER_FREQUENCY_MAX);
 
   //** Define logic with condition and relation
-  Relation1to1* relationBuzzerOn = new Relation1to1(NULL, buzzer, distanceSensor);
+  Relation* relationBuzzerOn = new Relation1to1(NULL, buzzer, distanceSensor);
   // ***))
 
   // Initialize control
