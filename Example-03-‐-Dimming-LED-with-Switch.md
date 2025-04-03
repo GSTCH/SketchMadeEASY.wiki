@@ -17,25 +17,25 @@ void setup() {
 
   //** Create actuator:
   // A variable output has a range of 0...255. It uses a PWM pin.
-  VariableOutput* led = new VariableOutput(LED_PIN);
+  Actuator* led = new VariableOutput(LED_PIN);
 
   //** Create input:
   // Switch as input for condition. A switch with two positions 
   // knows the value On and Off.
-  Switch2Position* switchOnOff = new Switch2Position(SWITCH_PIN);
+  Input* switchOnOff = new Switch2Position(SWITCH_PIN);
 
   // Input for the actuator is a variable input has a range 
   // of 0...1023. This is an analog pin. the range is autmatic mapped.
-  VariableInput* poti = new VariableInput(POTI_PIN);
+  Input* poti = new VariableInput(POTI_PIN);
 
   //** Define logic with conditions and relations
   // Define relation when button is on
-  CompareCondition* conditionSwitchOn = new CompareCondition(switchOnOff, OpEQ, Switch2Position::On);
-  Relation1to1* switchOnRelation = new Relation1to1(conditionSwitchOn, led, poti);
+  Condition* conditionSwitchOn = new CompareCondition(switchOnOff, OpEQ, Switch2Position::On);
+  Relation* switchOnRelation = new Relation1to1(conditionSwitchOn, led, poti);
 
   // Define relation when button is off
-  CompareCondition* conditionSwitchOff = new CompareCondition(switchOnOff, OpEQ, Switch2Position::Off);
-  Relation1to1* switchOffRelation = new Relation1to1(conditionSwitchOff, led, FixValue::Off());
+  Condition* conditionSwitchOff = new CompareCondition(switchOnOff, OpEQ, Switch2Position::Off);
+  Relation* switchOffRelation = new Relation1to1(conditionSwitchOff, led, FixValue::Off());
   // ***))
 
   // Initialize control
