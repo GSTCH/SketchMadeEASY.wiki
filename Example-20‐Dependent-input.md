@@ -18,20 +18,20 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   // Switch define the input to use 
-  Switch3Position* modeSelectorSwitch = new Switch3Position(PIN_SWITCH_MODE1, PIN_SWITCH_MODE2);
+  Input* modeSelectorSwitch = new Switch3Position(PIN_SWITCH_MODE1, PIN_SWITCH_MODE2);
 
   // DependentInput use the input in relation of the switch value.
-  DependentInput* dependentInput = new DependentInput(
+  Input* dependentInput = new DependentInput(
     modeSelectorSwitch, 
     FixValue::Off(), // Pos0: Off
     FixValue::Percent(50), // Pos1: 50%
     new VariableInput(A0)); // Pos2: Variable: 0..100%
 
   // Create actuator
-  VariableOutput* led = new VariableOutput(LED_PIN);
+  Actuator* led = new VariableOutput(LED_PIN);
 
   // Define logic with a relation (without any condition)
-  Relation1to1* switchOnRelation = new Relation1to1(NULL, led, dependentInput);
+  Relation* switchOnRelation = new Relation1to1(NULL, led, dependentInput);
 // ***))
 
   // Initialize control
