@@ -38,57 +38,56 @@ This example with a schematic of the Adafruit MotorShield V2. Change the actuato
 void setup() {
   //((*** Initialize: Configure your sketch here....
   //** Define Actuators:
-  MotorI2C* motorToogles = new MotorI2C(MOTOR_TOGGLE_NUMBER);    // Create toggeling motor
-  MotorI2C* motorTimed = new MotorI2C(MOTOR_TIMED_NUMBER);       // Create timed motor
+  Actuator* motorToogles = new MotorI2C(MOTOR_TOGGLE_NUMBER);    // Create toggeling motor
+  Actuator* motorTimed = new MotorI2C(MOTOR_TIMED_NUMBER);       // Create timed motor
 
   //** Define Input
   // Main switch to start/stop all.
-  Switch2Position* mainSwitch = new Switch2Position(MAIN_SWITCH_PIN, smPullUpExternal);
+  Input* mainSwitch = new Switch2Position(MAIN_SWITCH_PIN, smPullUpExternal);
 
   // Create the speed inputs
-  VariableInput* motorSpeed = new VariableInput(VARIABLE_INPUT_PIN);
-  Inverter* inverter = new Inverter(motorSpeed);
-  FixValue* stopSpeed = FixValue::Off();
+  Input* motorSpeed = new VariableInput(VARIABLE_INPUT_PIN);
+  Input* inverter = new Inverter(motorSpeed);
+  Input* stopSpeed = FixValue::Off();
 
   // Define input monoflop to the limit switch, they turn the move of toggeling motor
-  MonoFlop* monoFlopLeft = new MonoFlop(MONOFLOP_LEFT_PIN, MONOFLOP_LEFT_HIGH_DELAY, MONOFLOP_LEFT_LOW_DELAY, true, smPullUpExternal);
-  MonoFlop* monoFlopRight = new MonoFlop(MONOFLOP_RIGHT_PIN, MONOFLOP_RIGHT_HIGH_DELAY, MONOFLOP_RIGHT_LOW_DELAY, false, smPullUpExternal);
+  Input* monoFlopLeft = new MonoFlop(MONOFLOP_LEFT_PIN, MONOFLOP_LEFT_HIGH_DELAY, MONOFLOP_LEFT_LOW_DELAY, true, smPullUpExternal);
+  Input* monoFlopRight = new MonoFlop(MONOFLOP_RIGHT_PIN, MONOFLOP_RIGHT_HIGH_DELAY, MONOFLOP_RIGHT_LOW_DELAY, false, smPullUpExternal);
 
   //** Define logic with condition and relation
   // ActuatorCollections are used because more than one actuator depends on the same condition.
   // Because each ActuatorCollectionItems has its own input, the Relation has no input (NULL).
 
   // Relation 1: Toggle motor reach limit switch left. Timed motor start for a defined time (backward).
-  LogicCondition* monoFlopLeftHigh = new LogicCondition(mainSwitch, OpEQ, Switch2Position::On, LgAND, monoFlopLeft, OpEQ, MonoFlop::StateHigh);
-  ActuatorCollection* toggleMotorStopDelayMotorStartBackward = new ActuatorCollection(motorToogles, stopSpeed, motorTimed, inverter);
-  Relation1to1* toggleMotorReachLimitSwitchLeft = new Relation1to1(monoFlopLeftHigh, toggleMotorStopDelayMotorStartBackward, NULL);
+  Condition* monoFlopLeftHigh = new LogicCondition(mainSwitch, OpEQ, Switch2Position::On, LgAND, monoFlopLeft, OpEQ, MonoFlop::StateHigh);
+  Actuator* toggleMotorStopDelayMotorStartBackward = new ActuatorCollection(motorToogles, stopSpeed, motorTimed, inverter);
+  Relation* toggleMotorReachLimitSwitchLeft = new Relation1to1(monoFlopLeftHigh, toggleMotorStopDelayMotorStartBackward, NULL);
 
   // Relation 2: Timer duration ended, stop timed motor and start toggle motor in direction to right
-  LogicCondition* monoFlopLeftHighTimerEnd = new LogicCondition(mainSwitch, OpEQ, Switch2Position::On, LgAND, monoFlopLeft, OpEQ, MonoFlop::StateHighTimerEnd);
-  ActuatorCollection* toggleMotorStopDelayMotorStartToRight = new ActuatorCollection(motorToogles, motorSpeed, motorTimed, stopSpeed);
-  Relation1to1* timedMotorStopToggleMotorStartToRight = new Relation1to1(monoFlopLeftHighTimerEnd, toggleMotorStopDelayMotorStartToRight, NULL);
-
+  Condition* monoFlopLeftHighTimerEnd = new LogicCondition(mainSwitch, OpEQ, Switch2Position::On, LgAND, monoFlopLeft, OpEQ, MonoFlop::StateHighTimerEnd);
+  Actuator* toggleMotorStopDelayMotorStartToRight = new ActuatorCollection(motorToogles, motorSpeed, motorTimed, stopSpeed);
+  Relation* timedMotorStopToggleMotorStartToRight = new Relation1to1(monoFlopLeftHighTimerEnd, toggleMotorStopDelayMotorStartToRight, NULL);
 
   // Relation 3: Toggle motor reach limit switch right. Timed motor start for a defined time (forward).
-  LogicCondition* monoFlopRightHigh = new LogicCondition(mainSwitch, OpEQ, Switch2Position::On, LgAND, monoFlopRight, OpEQ, MonoFlop::StateHigh);
-  ActuatorCollection* toggleMotorStopDelayMotorStartForward = new ActuatorCollection(motorToogles, stopSpeed, motorTimed, motorSpeed);
-  Relation1to1* motorTimedStartRight = new Relation1to1(monoFlopRightHigh, toggleMotorStopDelayMotorStartForward, NULL);
+  Condition* monoFlopRightHigh = new LogicCondition(mainSwitch, OpEQ, Switch2Position::On, LgAND, monoFlopRight, OpEQ, MonoFlop::StateHigh);
+  Actuator* toggleMotorStopDelayMotorStartForward = new ActuatorCollection(motorToogles, stopSpeed, motorTimed, motorSpeed);
+  Relation* motorTimedStartRight = new Relation1to1(monoFlopRightHigh, toggleMotorStopDelayMotorStartForward, NULL);
 
   // Relation 4: Timer duration ended, stop timed motor and start toggle motor in direction to left
-  LogicCondition* monoFlopRightHighTimerEnd = new LogicCondition(mainSwitch, OpEQ, 1, LgAND, monoFlopRight, OpEQ, MonoFlop::StateHighTimerEnd);
-  ActuatorCollection* toggleMotorStopDelayMotorStartToLeft = new ActuatorCollection(motorToogles, inverter, motorTimed, stopSpeed);
-  Relation1to1* timedMotorStopToggleMotorStartToLeft = new Relation1to1(monoFlopRightHighTimerEnd, toggleMotorStopDelayMotorStartToLeft, NULL);
+  Condition* monoFlopRightHighTimerEnd = new LogicCondition(mainSwitch, OpEQ, 1, LgAND, monoFlopRight, OpEQ, MonoFlop::StateHighTimerEnd);
+  Actuator* toggleMotorStopDelayMotorStartToLeft = new ActuatorCollection(motorToogles, inverter, motorTimed, stopSpeed);
+  Relation* timedMotorStopToggleMotorStartToLeft = new Relation1to1(monoFlopRightHighTimerEnd, toggleMotorStopDelayMotorStartToLeft, NULL);
 
   // Relation 5: Imidiately stop when main switch goes to low.
-  CompareCondition* motorStopCondition = new CompareCondition(mainSwitch, OpEQ, Switch2Position::Off);
+  Condition* motorStopCondition = new CompareCondition(mainSwitch, OpEQ, Switch2Position::Off);
   // A different notation is used here. Up to 4 items are possible per constructor argument (as above),
   // this kind can contain any number of ActuatorCollectionItems.
   // A define is used for readability. It's not a const because they uses memory.
   #define ACTUATOR_COLLLECTION_ITEM_SIZE 2
-  ActuatorCollectionItem** stopAllMotors = new ActuatorCollectionItem*[ACTUATOR_COLLLECTION_ITEM_SIZE];
+  CollectionItem** stopAllMotors = new ActuatorCollectionItem*[ACTUATOR_COLLLECTION_ITEM_SIZE];
   stopAllMotors[0] = new ActuatorCollectionItem(motorToogles, stopSpeed);
   stopAllMotors[1] = new ActuatorCollectionItem(motorTimed, stopSpeed);
-  Relation1to1* relationStopAllMotors = new Relation1to1(motorStopCondition, stopAllMotors, ACTUATOR_COLLLECTION_ITEM_SIZE);
+  Relation* relationStopAllMotors = new Relation1to1(motorStopCondition, stopAllMotors, ACTUATOR_COLLLECTION_ITEM_SIZE);
   // ***))
 
   // Initialize control
