@@ -28,13 +28,13 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   //** Define Actuators:
-  ServoT1* servo = new ServoT1(SERVO_PIN, SERVO_MIN_ANGLE, SERVO_MAX_ANGLE);
+  Actuator* servo = new ServoT1(SERVO_PIN, SERVO_MIN_ANGLE, SERVO_MAX_ANGLE);
 
   //** Define Input
-  VariableInput* poti = new VariableInput(VARIABLE_INPUT_PIN);
+  Input* poti = new VariableInput(VARIABLE_INPUT_PIN);
 
   //** Define logic with condition and relation
-  Relation1to1* relationServo = new Relation1to1( NULL, servo, poti );
+  Relation* relationServo = new Relation1to1( NULL, servo, poti );
   // ***))
 
   // Initialize control
