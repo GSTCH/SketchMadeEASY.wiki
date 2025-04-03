@@ -29,31 +29,31 @@ void setup()
   //((*** Initialize: Configure your sketch here....
   
   //** Create actuator:
-  MotorL298* motor = new MotorL298(MOTOR_DIRECTIONPIN, MOTOR_SPEEDPIN);
+  Actuator* motor = new MotorL298(MOTOR_DIRECTIONPIN, MOTOR_SPEEDPIN);
 
   //** Create input:
   // Switch used by condition in the logic.
-  Switch3Position* motorSwitch = new Switch3Position(MOTOR_SWITCH_FORWARDPIN, MOTOR_SWITCH_BACKWARDPIN);
+  Input* motorSwitch = new Switch3Position(MOTOR_SWITCH_FORWARDPIN, MOTOR_SWITCH_BACKWARDPIN);
 
   // Variable input sets the rotation speed of the motor.
-  VariableInput* motorSpeed = new VariableInput(VARIABLE_INPUT_PIN);
+  Input* motorSpeed = new VariableInput(VARIABLE_INPUT_PIN);
   // To turn backward, change sign to negativ, this makes the Inverter.
-  Inverter* inverter = new Inverter(motorSpeed);
+  Input* inverter = new Inverter(motorSpeed);
 
   //** Define logic with conditions and relations
   // Define relation when switch is at position 1 
   // --> Turn forward with variable speed in dependency of the variable input (potentiometer)
-  CompareCondition* motorForwardCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::Pos1);
-  Relation1to1* relationMotorForward = new Relation1to1(motorForwardCondition, motor, motorSpeed);
+  Condition* motorForwardCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::Pos1);
+  Relation* relationMotorForward = new Relation1to1(motorForwardCondition, motor, motorSpeed);
 
   // Define relation when switch is at position 2 
   // --> Turn backward with variable speed in dependency of the variable input (potentiometer)
-  CompareCondition* motorBackwardCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::Pos2);
-  Relation1to1* relationMotorBackward = new Relation1to1(motorBackwardCondition, motor, inverter);
+  Condition* motorBackwardCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::Pos2);
+  Relation* relationMotorBackward = new Relation1to1(motorBackwardCondition, motor, inverter);
 
   // Define relation when switch is at position 0 --> stopped
-  CompareCondition* motorStopCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::PosMid);
-  Relation1to1* relationMotorStop = new Relation1to1(motorStopCondition, motor, FixValue::Off());
+  Condition* motorStopCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::PosMid);
+  Relation* relationMotorStop = new Relation1to1(motorStopCondition, motor, FixValue::Off());
  // ***))
 
   // Initialize control
@@ -91,31 +91,31 @@ void setup()
   //((*** Initialize: Configure your sketch here....
   
   //** Create actuator:
-  MotorI2C* motor = new MotorI2C(MOTOR_NUMBER);
+  Actuator* motor = new MotorI2C(MOTOR_NUMBER);
 
   //** Create input:
   // Switch used by condition in the logic.
-  Switch3Position* motorSwitch = new Switch3Position(MOTOR_SWITCH_FORWARDPIN, MOTOR_SWITCH_BACKWARDPIN);
+  Input* motorSwitch = new Switch3Position(MOTOR_SWITCH_FORWARDPIN, MOTOR_SWITCH_BACKWARDPIN);
 
   // Variable input sets the rotation speed of the motor.
-  VariableInput* motorSpeed = new VariableInput(VARIABLE_INPUT_PIN);
+  Input* motorSpeed = new VariableInput(VARIABLE_INPUT_PIN);
   // To turn backward, change sign to negativ, this makes the Inverter.
-  Inverter* inverter = new Inverter(motorSpeed);
+  Input* inverter = new Inverter(motorSpeed);
 
   //** Define logic with conditions and relations
   // Define relation when switch is at position 1 
   // --> Turn forward with variable speed in dependency of the variable input (potentiometer)
-  CompareCondition* motorForwardCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::Pos1);
-  Relation1to1* relationMotorForward = new Relation1to1(motorForwardCondition, motor, motorSpeed);
+  Condition* motorForwardCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::Pos1);
+  Relation* relationMotorForward = new Relation1to1(motorForwardCondition, motor, motorSpeed);
 
   // Define relation when switch is at position 2 
   // --> Turn backward with variable speed in dependency of the variable input (potentiometer)
-  CompareCondition* motorBackwardCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::Pos2);
-  Relation1to1* relationMotorBackward = new Relation1to1(motorBackwardCondition, motor, inverter);
+  Condition* motorBackwardCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::Pos2);
+  Relation* relationMotorBackward = new Relation1to1(motorBackwardCondition, motor, inverter);
 
   // Define relation when switch is at position 0 --> stopped
-  CompareCondition* motorStopCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::PosMid);
-  Relation1to1* relationMotorStop = new Relation1to1(motorStopCondition, motor, FixValue::Off());
+  Condition* motorStopCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::PosMid);
+  Relation* relationMotorStop = new Relation1to1(motorStopCondition, motor, FixValue::Off());
  // ***))
 
   // Initialize control
@@ -156,31 +156,31 @@ void setup()
   //((*** Initialize: Configure your sketch here....
   
   //** Create actuator:
-  MotorL9110* motor = new MotorL9110(MOTOR_PINA1, MOTOR_PINB1);
+  Actuator* motor = new MotorL9110(MOTOR_PINA1, MOTOR_PINB1);
 
   //** Create input:
   // Switch used by condition in the logic.
-  Switch3Position* motorSwitch = new Switch3Position(MOTOR_SWITCH_FORWARDPIN, MOTOR_SWITCH_BACKWARDPIN);
+  Input* motorSwitch = new Switch3Position(MOTOR_SWITCH_FORWARDPIN, MOTOR_SWITCH_BACKWARDPIN);
 
   // Variable input sets the rotation speed of the motor.
-  VariableInput* motorSpeed = new VariableInput(VARIABLE_INPUT_PIN);
+  Input* motorSpeed = new VariableInput(VARIABLE_INPUT_PIN);
   // To turn backward, change sign to negativ, this makes the Inverter.
-  Inverter* inverter = new Inverter(motorSpeed);
+  Input* inverter = new Inverter(motorSpeed);
 
   //** Define logic with conditions and relations
   // Define relation when switch is at position 1 
   // --> Turn forward with variable speed in dependency of the variable input (potentiometer)
-  CompareCondition* motorForwardCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::Pos1);
-  Relation1to1* relationMotorForward = new Relation1to1(motorForwardCondition, motor, motorSpeed);
+  Condition* motorForwardCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::Pos1);
+  Relation* relationMotorForward = new Relation1to1(motorForwardCondition, motor, motorSpeed);
 
   // Define relation when switch is at position 2 
   // --> Turn backward with variable speed in dependency of the variable input (potentiometer)
-  CompareCondition* motorBackwardCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::Pos2);
-  Relation1to1* relationMotorBackward = new Relation1to1(motorBackwardCondition, motor, inverter);
+  Condition* motorBackwardCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::Pos2);
+  Relation* relationMotorBackward = new Relation1to1(motorBackwardCondition, motor, inverter);
 
   // Define relation when switch is at position 0 --> stopped
-  CompareCondition* motorStopCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::PosMid);
-  Relation1to1* relationMotorStop = new Relation1to1(motorStopCondition, motor, FixValue::Off());
+  Condition* motorStopCondition = new CompareCondition(motorSwitch, OpEQ, Switch3Position::PosMid);
+  Relation* relationMotorStop = new Relation1to1(motorStopCondition, motor, FixValue::Off());
  // ***))
 
   // Initialize control
