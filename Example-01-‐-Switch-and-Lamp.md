@@ -17,20 +17,20 @@ void setup() {
 
   //---- Create input:   
   // A switch with two positions knows the value On and Off.   
-  Switch2Position* switchOnOff = new Switch2Position(SWITCH_PIN);
+  Input* switchOnOff = new Switch2Position(SWITCH_PIN);
 
   //---- Create actuator:   
   // A DigitalOutput knows the value On and Off.   
-  DigitalOutput* led = new DigitalOutput(LED_PIN);
+  Actuator* led = new DigitalOutput(LED_PIN);
 
   //---- Define logic with conditions and relations   
   // Define relation when switch is on   
-  CompareCondition* conditionSwitchOn = new CompareCondition(switchOnOff, OpEQ, Switch2Position::On);
-  Relation1to1* switchOnRelation = new Relation1to1(conditionSwitchOn, led, FixValue::On());
+  Condition* conditionSwitchOn = new CompareCondition(switchOnOff, OpEQ, Switch2Position::On);
+  Relation* switchOnRelation = new Relation1to1(conditionSwitchOn, led, FixValue::On());
 
   // Define relation when switch is off   
-  CompareCondition* conditionSwitchOff = new CompareCondition(switchOnOff, OpEQ, Switch2Position::Off);
-  Relation1to1* switchOffRelation = new Relation1to1(conditionSwitchOff, led, FixValue::Off());
+  Condition* conditionSwitchOff = new CompareCondition(switchOnOff, OpEQ, Switch2Position::Off);
+  Relation* switchOffRelation = new Relation1to1(conditionSwitchOff, led, FixValue::Off());
   //-----------------))   
 
   // Initialize control  
