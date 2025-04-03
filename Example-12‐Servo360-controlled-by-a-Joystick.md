@@ -23,14 +23,14 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   //** Define Actuators:
-  MotorServo360T1* servo360 = new MotorServo360T1(SERVO360_PIN);
+  Actuator* servo360 = new MotorServo360T1(SERVO360_PIN);
 
   //** Define Input
-  JoystickAxis* xAxis = new JoystickAxis(JOYSTICK_AXIS_PIN, false);
+  Input* xAxis = new JoystickAxis(JOYSTICK_AXIS_PIN, false);
 
   //** Define logic with condition and relation
   // No condition (NULL) because the relation is always active
-  Relation1to1* relationServo = new Relation1to1( NULL, servo360, xAxis );
+  Relation* relationServo = new Relation1to1( NULL, servo360, xAxis );
   // ***))
 
   // Initialize control
@@ -63,14 +63,14 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   //** Define Actuators:
-  MotorServo360T2* servo360 = new MotorServo360T2(SERVO360_PIN);
+  Actuator* servo360 = new MotorServo360T2(SERVO360_PIN);
 
   //** Define Input
-  JoystickAxis* xAxis = new JoystickAxis(JOYSTICK_AXIS_PIN, false);
+  Input* xAxis = new JoystickAxis(JOYSTICK_AXIS_PIN, false);
 
   //** Define logic with condition and relation
   // No condition (NULL) because the relation is always active
-  Relation1to1* relationServo = new Relation1to1( NULL, servo360, xAxis );
+  Relation* relationServo = new Relation1to1( NULL, servo360, xAxis );
   // ***))
 
   // Initialize control
@@ -103,14 +103,14 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   //** Define Actuators:
-  MotorServo360Pwm* servo360 = new MotorServo360Pwm(SERVO360_PIN); 
+  Actuator* servo360 = new MotorServo360Pwm(SERVO360_PIN); 
 
   //** Define Input
-  JoystickAxis* xAxis = new JoystickAxis(JOYSTICK_AXIS_PIN, false);
+  Input* xAxis = new JoystickAxis(JOYSTICK_AXIS_PIN, false);
 
   //** Define logic with condition and relation
   // No condition (NULL) because the relation is always active
-  Relation1to1* relationServo = new Relation1to1( NULL, servo360, xAxis );
+  Relation* relationServo = new Relation1to1( NULL, servo360, xAxis );
   // ***))
 
   // Initialize control
@@ -143,14 +143,14 @@ void setup()
 {
   //((*** Initialize: Configure your sketch here....
   //** Define Actuators:
-  MotorServo360I2C* servo360 = new MotorServo360I2C(SERVO360_NR);
+  Actuator* servo360 = new MotorServo360I2C(SERVO360_NR);
 
   //** Define Input
-  JoystickAxis* xAxis = new JoystickAxis(JOYSTICK_AXIS_PIN, false);
+  Input* xAxis = new JoystickAxis(JOYSTICK_AXIS_PIN, false);
 
   //** Define logic with condition and relation
   // No condition (NULL) because the relation is always active
-  Relation1to1* relationServo = new Relation1to1( NULL, servo360, xAxis );
+  Relation* relationServo = new Relation1to1( NULL, servo360, xAxis );
   // ***))
 
   // Initialize control
