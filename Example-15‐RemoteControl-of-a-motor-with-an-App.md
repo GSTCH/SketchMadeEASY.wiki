@@ -76,16 +76,16 @@ void setup()
   //((*** Initialize: Configure your sketch here....
   //** Create actuator:
   // Different motor shields are supported, some are comment. Change comment and chose your motor shield.
-  MotorL9110* motor = new MotorL9110(MOTOR_PINA1, MOTOR_PINB1);
+  Actuator* motor = new MotorL9110(MOTOR_PINA1, MOTOR_PINB1);
 
   //** Define Input
   // RemoteControl, connected with bluetooth.
-  AppInventor* app = new AppInventor(scHard3);
+  RemoteControl* app = new AppInventor(scHard3);
 
   //** Define logic with condition and relation
   // No condition (NULL) because the relation is always active. 
   // With GetControl the AppInventor class creates the input control and returns its pointer. 
-  Relation1to1* relationFlySkyToMotor = new Relation1to1(NULL, motor, app->getControl(rcJoystick1Y));
+  Relation* relationFlySkyToMotor = new Relation1to1(NULL, motor, app->getControl(rcJoystick1Y));
   // ***))
 
   // Initialize control
@@ -120,16 +120,16 @@ void setup()
   //((*** Initialize: Configure your sketch here....
   //** Create actuator:
   // Different motor shields are supported, some are comment. Change comment and chose your motor shield.
-  MotorL298* motor = new MotorL298(MOTOR_DIRECTIONPIN, MOTOR_SPEEDPIN);
+  Actuator* motor = new MotorL298(MOTOR_DIRECTIONPIN, MOTOR_SPEEDPIN);
 
   //** Define Input
   // RemoteControl, connected with bluetooth.
-  AppInventor* app = new AppInventor(scHard3);
+  RemoteControl* app = new AppInventor(scHard3);
 
   //** Define logic with condition and relation
   // No condition (NULL) because the relation is always active. 
   // With GetControl the AppInventor class creates the input control and returns its pointer. 
-  Relation1to1* relationFlySkyToMotor = new Relation1to1(NULL, motor, app->getControl(rcJoystick1Y));
+  Relation* relationFlySkyToMotor = new Relation1to1(NULL, motor, app->getControl(rcJoystick1Y));
   // ***))
 
   // Initialize control
